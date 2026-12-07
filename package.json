@@ -1,0 +1,17 @@
+{
+  "name": "triangulos-de-heron",
+  "version": "1.0.0",
+  "description": "Triangulos de Heron ate perimetro 4000 por x, y, z e por lados em BigInt: 34.731, toda area multiplo de 6, so cinco com area igual ao perimetro e cada vez mais primitivos sem altura inteira",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "medir": "node ferramentas/medidor.js"
+  },
+  "license": "MIT",
+  "private": false
+}
